@@ -4,6 +4,7 @@
 
 | 번호 | 날짜 | 가이드 | 짧은 주소 |
 |---|---|---|---|
+| 7 | 2026-12-03 | [클로드로 만든 화면, 내 컴퓨터에 앱으로 깔기 (Claude '앱으로 설치')](2026-12-install-as-app/README.md) | `citizendev9c.com/7` |
 | 6 | 2026-12-01 | [시댄스보다 6배 싼 사진→영상 AI 1위 MAGI-2, 광고 3개로 비교해 봤습니다](2026-12-magi-2/README.md) | `citizendev9c.com/6` |
 | 5 | 2026-11-29 | [AI PPT를 처음부터 회사 양식으로: Claude 디자인 시스템 쓰는 법](2026-11-ppt-house-rules/README.md) | `citizendev9c.com/5` |
 | 4 | 2026-11-26 | [AI 답, 글로만 말고 그림·웹페이지로도 받기 (Claude)](2026-11-answer-as-diagram/README.md) | `citizendev9c.com/4` |
