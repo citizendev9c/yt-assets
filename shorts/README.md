@@ -4,6 +4,7 @@
 
 | 번호 | 날짜 | 가이드 | 짧은 주소 |
 |---|---|---|---|
+| 9 | 2026-12-08 | [아마존 에르고 모델 비교 가이드: 클로드·GPT·제미나이·Kimi와 같은 일을 시켜 봤습니다](2026-12-amazon-ergo/README.md) | `citizendev9c.com/9` |
 | 8 | 2026-12-06 | [챗GPT 닷츠 × 국내 플랫폼 — 올리브영·무신사에 장바구니까지 시켜 봤습니다](2026-12-chatgpt-dots/README.md) | `citizendev9c.com/8` |
 | 7 | 2026-12-03 | [클로드로 만든 화면, 내 컴퓨터에 앱으로 깔기 (Claude '앱으로 설치')](2026-12-install-as-app/README.md) | `citizendev9c.com/7` |
 | 6 | 2026-12-01 | [시댄스보다 6배 싼 사진→영상 AI 1위 MAGI-2, 광고 3개로 비교해 봤습니다](2026-12-magi-2/README.md) | `citizendev9c.com/6` |
