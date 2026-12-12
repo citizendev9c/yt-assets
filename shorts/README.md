@@ -4,6 +4,7 @@
 
 | 번호 | 날짜 | 가이드 | 짧은 주소 |
 |---|---|---|---|
+| 11 | 2026-12-13 | [클로드가 내 이름으로 메일 보내기 전에 꼭 묻게 하기 (Claude × Gmail 보내기 권한)](2026-12-claude-gmail-send-ask/README.md) | `citizendev9c.com/11` |
 | 10 | 2026-12-10 | [클로드에서 만든 캔바 디자인, 캔바 안 열고 대화 옆 창에서 고치기 (Claude × Canva 옆 창)](2026-12-canva-side-panel/README.md) | `citizendev9c.com/10` |
 | 9 | 2026-12-08 | [아마존 에르고 모델 비교 가이드: 클로드·GPT·제미나이·Kimi와 같은 일을 시켜 봤습니다](2026-12-amazon-ergo/README.md) | `citizendev9c.com/9` |
 | 8 | 2026-12-06 | [챗GPT 닷츠 × 국내 플랫폼 — 올리브영·무신사에 장바구니까지 시켜 봤습니다](2026-12-chatgpt-dots/README.md) | `citizendev9c.com/8` |
