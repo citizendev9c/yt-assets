@@ -4,6 +4,7 @@
 
 | 번호 | 날짜 | 가이드 | 짧은 주소 |
 |---|---|---|---|
+| 14 | 2026-12-20 | [클로드 지침 덜어 내기 가이드 (지울 줄은 클로드에게 고르게)](2026-12-claude-trim-instructions/README.md) | `citizendev9c.com/14` |
 | 13 | 2026-12-17 | [클로드 스킬 설치 전 확인 가이드 (가짜 스킬 거르는 3가지)](2026-12-claude-fake-skills/README.md) | `citizendev9c.com/13` |
 | 12 | 2026-12-15 | [나노바나나 3로 이미지 한 부분만 고치기 (레이어 나누기 · 글꼴만 · 색만)](2026-12-nano-banana-3-edit/README.md) | `citizendev9c.com/12` |
 | 11 | 2026-12-13 | [클로드가 내 이름으로 메일 보내기 전에 꼭 묻게 하기 (Claude × Gmail 보내기 권한)](2026-12-claude-gmail-send-ask/README.md) | `citizendev9c.com/11` |
