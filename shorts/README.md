@@ -4,6 +4,7 @@
 
 | 번호 | 날짜 | 가이드 | 짧은 주소 |
 |---|---|---|---|
+| 17 | 2026-12-24 | [구글 시트 안 제미나이로 대시보드 만들고 링크로 보내기](2026-12-sheets-canvas-link/README.md) | `citizendev9c.com/17` |
 | 16 | 2026-12-27 | [챗GPT에 다나와 연결하기 (말로 묻고 최저가 받기)](2026-12-danawa-chatgpt/README.md) | `citizendev9c.com/16` |
 | 15 | 2026-12-22 | [클로드에 법제처 공식 연결하기 (지금 시행 중인 법으로 답받기)](2026-12-korea-law-mcp/README.md) | `citizendev9c.com/15` |
 | 14 | 2026-12-20 | [클로드 지침 덜어 내기 가이드 (지울 줄은 클로드에게 고르게)](2026-12-claude-trim-instructions/README.md) | `citizendev9c.com/14` |
