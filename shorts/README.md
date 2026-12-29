@@ -4,6 +4,7 @@
 
 | 번호 | 날짜 | 가이드 | 짧은 주소 |
 |---|---|---|---|
+| 18 | 2026-12-29 | [제미나이 라이브로 카메라에 비춘 것을 구글 시트로 만들기](2026-12-gemini-live-sheet/README.md) | `citizendev9c.com/18` |
 | 17 | 2026-12-24 | [구글 시트 안 제미나이로 대시보드 만들고 링크로 보내기](2026-12-sheets-canvas-link/README.md) | `citizendev9c.com/17` |
 | 16 | 2026-12-27 | [챗GPT에 다나와 연결하기 (말로 묻고 최저가 받기)](2026-12-danawa-chatgpt/README.md) | `citizendev9c.com/16` |
 | 15 | 2026-12-22 | [클로드에 법제처 공식 연결하기 (지금 시행 중인 법으로 답받기)](2026-12-korea-law-mcp/README.md) | `citizendev9c.com/15` |
