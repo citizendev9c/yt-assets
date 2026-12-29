@@ -174,7 +174,7 @@
 
 - [KT](https://chatgpt.com/plugins/plugin_asdk_app_6a8b9bcb571c8191a9f0a4f5c2279512) · [유플러스](https://chatgpt.com/plugins/plugin_asdk_app_6a8d1e50c53c8191b697d613a0f17a3b) · [LG ThinQ](https://chatgpt.com/plugins/plugin_asdk_app_6a4ee12d38648191a0581304dce1efa2) · [Samsung SmartThings (Labs)](https://chatgpt.com/plugins/plugin_asdk_app_6a233b43e33c819193b2782e09307603) · [롯데캐슬&르엘](https://chatgpt.com/plugins/plugin_asdk_app_69899dfedbfc8191b9305166bce668c1) · [롯데캐피탈](https://chatgpt.com/plugins/plugin_asdk_app_698d4cc19ddc819187386d651434bb69) · [롯데택배](https://chatgpt.com/plugins/plugin_asdk_app_697bf662b2ac819194deae5e131112ba) · [엘포인트](https://chatgpt.com/plugins/plugin_asdk_app_6997ca4101888191b2f9caee3bf34ea3)
 
-이 밖에 업무·데이터·학습·운세 같은 한국 플러그인이 116개, 한국을 다루지만 한국 회사인지 확인하지 못한 것이 28개 있습니다. 개인 개발자가 만든 도구가 많고 우리가 써 보지 않아서 하나씩 적지 않았습니다.
+이 밖에 업무·데이터·학습·운세 같은 한국 플러그인이 116개, 그 밖에 한국을 다루는 플러그인이 28개 있습니다. 개인 개발자가 만든 도구가 많고 우리가 써 보지 않아서 하나씩 적지 않았습니다.
 
 12월 5일 디렉터리 기준입니다. 디렉터리는 계속 바뀝니다.
 
