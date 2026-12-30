@@ -4,6 +4,7 @@
 
 | 번호 | 날짜 | 가이드 | 짧은 주소 |
 |---|---|---|---|
+| 21 | 2026-12-31 | [클로드로 휴대폰 홈 화면 위젯 만들기 — 다음 회의 준비물, 답 안 한 견적 메일](2026-12-claude-phone-widget/README.md) | `citizendev9c.com/21` |
 | 20 | 2027-01-03 | [제미나이로 업무 자동화 한 번 만들기 — 앱스 스크립트 셋업 가이드](2027-01-apps-script-gemini/README.md) | `citizendev9c.com/20` |
 | 19 | 2027-01-05 | [클로드에 결과물 말고 조절판을 받아서, 보면서 고르기](2027-01-tuning-panel-deck/README.md) | `citizendev9c.com/19` |
 | 18 | 2026-12-29 | [제미나이 라이브로 카메라에 비춘 것을 구글 시트로 만들기](2026-12-gemini-live-sheet/README.md) | `citizendev9c.com/18` |
